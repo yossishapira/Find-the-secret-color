@@ -32,14 +32,14 @@ export default function GridLayout() {
   
     return (
 
-        <div className='bg-blue-950 h-200 w-200 justify-self-center justify-center'>
+        <div id='main-div' className='bg-blue-950 h-200 w-200 justify-self-center justify-center'>
             <div className='flex justify-self-center justify-center'>
                 <p className='text-4xl text-amber-50 mt-2'>Find the Secret Color!</p>
                 <p className='border h-8 w-8 mt-4 bg-fuchsia-600'></p>
             </div>
 
 
-            <div className='grid grid-cols-10 h-130 w-140 m-10 justify-self-center gap-1'>
+            <div id='grid-div' className='grid grid-cols-10 h-130 w-140 m-10 justify-self-center gap-1'>
                 {board.map((num) => (
                     <div onClick={handelClick} id={num} key={num} className='border-white border hover:scale-105 bg-black text-amber-50'></div>
 
