@@ -3,11 +3,8 @@ import { useEffect, useState } from 'react'
 export default function GridLayout() {
     const [count, setCount] = useState(0)
     const [play, setPlay] = useState(false)
-    const [numRandom] = useState(Math.floor(Math.random() * 100));
-    useEffect(() => {
-        console.log(numRandom)
+    const [numRandom] = useState(Math.floor(Math.random() * 100)+1);
 
-    }, [])
     const board = [];
     for (let i = 1; i < 101; i++) {
         board.push(i)
